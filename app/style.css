@@ -1,0 +1,59 @@
+/* DealBoard — a dark, high-contrast deals board. Original design; system fonts only, no external assets. */
+:root { --bg:#14100c; --panel:#221a12; --panel2:#2c2115; --ink:#fff7ea; --muted:#d8c3a5; --accent:#ffb020; --accent2:#ff7847; --good:#7ee787; --warn:#ffd166; --bad:#ff8fa3; --line:#4a3823; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+a { color:var(--accent); }
+.site-head { display:flex; flex-wrap:wrap; gap:.4rem 1rem; align-items:baseline; padding:1rem 1.2rem .4rem; }
+.brand { font-size:1.7rem; font-weight:800; color:var(--ink); text-decoration:none; }
+.tagline { color:var(--muted); margin:0; }
+.hero { padding:.6rem 1.2rem 0; }
+.hero h1 { font-size:2rem; margin:.2rem 0; }
+.hero p { color:var(--muted); max-width:60ch; }
+.controls { display:flex; flex-wrap:wrap; gap:.6rem; padding:.8rem 1.2rem; background:var(--panel); border-block:1px solid var(--line); position:sticky; top:0; z-index:5; }
+.controls label { display:flex; flex-direction:column; gap:.25rem; font-size:.8rem; color:var(--muted); }
+.controls .search { flex:1 1 220px; }
+.controls input, .controls select { background:var(--panel2); color:var(--ink); border:1px solid var(--line); border-radius:.5rem; padding:.55rem .6rem; font-size:1rem; }
+.controls button { align-self:end; background:transparent; color:var(--accent); border:1px solid var(--accent); border-radius:.5rem; padding:.55rem .8rem; cursor:pointer; font-size:.95rem; }
+main { padding:0 1.2rem 1rem; }
+.highlights h2 { margin:1rem 0 .5rem; }
+.hl-row { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:.7rem; }
+.hl { background:linear-gradient(135deg,#3a2410,#59330f); border:1px solid var(--accent2); border-radius:.8rem; padding:.8rem; text-decoration:none; color:var(--ink); display:flex; flex-direction:column; gap:.2rem; }
+.hl-pct { font-size:1.5rem; font-weight:800; color:var(--accent); }
+.hl-title { font-weight:700; }
+.hl-price { color:var(--muted); }
+.count { color:var(--muted); }
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:.9rem; }
+.card { background:var(--panel); border:1px solid var(--line); border-radius:.9rem; padding:1rem; display:flex; flex-direction:column; gap:.35rem; }
+.card h3 { margin:.1rem 0; font-size:1.12rem; }
+.card h3 a { color:var(--ink); text-decoration:none; }
+.card-top { display:flex; justify-content:space-between; align-items:center; }
+.store { background:var(--panel2); border:1px solid var(--line); border-radius:2rem; padding:.15rem .6rem; font-size:.82rem; color:var(--muted); }
+.pct { font-weight:800; color:var(--accent); font-size:1.15rem; }
+.prices strong { font-size:1.5rem; }
+.prices s { color:var(--muted); }
+.prices.big strong { font-size:2.2rem; }
+.save { color:var(--good); font-weight:700; }
+.verdict { font-weight:700; margin:.1rem 0; }
+.v-newlow { color:var(--good); } .v-strong { color:#a7f3c9; } .v-routine { color:var(--warn); } .v-inflated { color:var(--bad); }
+.meta { color:var(--muted); font-size:.8rem; margin:.1rem 0; }
+.card-actions { margin-top:auto; display:flex; gap:.5rem; }
+.btn { background:var(--accent); color:#241a05; font-weight:800; border-radius:.6rem; padding:.55rem .9rem; text-decoration:none; display:inline-block; }
+.btn.ghost { background:transparent; color:var(--accent); border:1px solid var(--accent); }
+.big-btn { font-size:1.1rem; padding:.8rem 1.2rem; }
+.detail { max-width:760px; }
+.detail h2 { font-size:1.8rem; margin:.3rem 0; }
+.note { font-size:1.05rem; }
+.facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:.6rem; }
+.facts div { background:var(--panel); border:1px solid var(--line); border-radius:.7rem; padding:.6rem .8rem; }
+.facts dt { color:var(--muted); font-size:.78rem; text-transform:uppercase; letter-spacing:.04em; }
+.facts dd { margin:.2rem 0 0; font-weight:600; }
+.compare { background:var(--panel); border:1px solid var(--line); border-radius:.8rem; padding:.8rem 1rem; margin-top:1rem; }
+.best-note { color:var(--good); font-weight:700; }
+.empty { background:var(--panel); border:1px dashed var(--line); border-radius:.8rem; padding:1.2rem; }
+footer { padding:1rem 1.2rem 2rem; color:var(--muted); font-size:.88rem; border-top:1px solid var(--line); }
+@media (max-width:560px) {
+  .grid { grid-template-columns:1fr; }
+  .hero h1 { font-size:1.55rem; }
+  .controls { position:static; }
+  .brand { font-size:1.4rem; }
+}

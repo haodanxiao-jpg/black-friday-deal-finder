@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealBoard — Checked Black Friday & Cyber Monday Deals 2026</title>
+<meta name="description" content="36 Black Friday and Cyber Monday 2026 deals, each price-checked against a named source, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="#/">🏷️ DealBoard</a>
+  <p class="tagline">Checked Black Friday &amp; Cyber Monday deals — real prices, honest verdicts.</p>
+</header>
+<section class="controls" id="controls">
+  <label class="search">Search deals
+    <input id="q" type="search" placeholder="Try “AirPods”, “OLED”, “LEGO”…" autocomplete="off">
+  </label>
+  <label>Category <select id="cat"></select></label>
+  <label>Store <select id="store"></select></label>
+  <label>Min. discount <select id="mindisc">
+    <option value="0">Any discount</option><option value="25">25% off or more</option>
+    <option value="40">40% off or more</option><option value="55">55% off or more</option>
+  </select></label>
+  <label>Verdict <select id="verdict">
+    <option value="">All verdicts</option><option value="new-low">★ New lows only</option>
+    <option value="strong">✓ Strong deals</option><option value="routine">≈ Routine sales</option>
+    <option value="inflated">⚠ Inflated framing</option>
+  </select></label>
+  <label>Sort <select id="sort">
+    <option value="score">Best deals first</option><option value="discount">Biggest discount %</option>
+    <option value="savings">Biggest saving $</option><option value="priceAsc">Price: low to high</option>
+    <option value="priceDesc">Price: high to low</option>
+  </select></label>
+  <button id="clear" type="button">Clear filters</button>
+</section>
+<main id="app"></main>
+<footer>
+  <p>Every price on this board was read by the maker on 28 Nov 2026 from the source named on each deal, and each deal links to that product at its store. Prices move fast on Black Friday weekend — the store page is the final word.</p>
+  <p>Verdicts: ★ New low = lowest checked price we could find · ✓ Strong = deep, genuine cut · ≈ Routine = a normal sale price · ⚠ Inflated = the discount framing overstates the saving.</p>
+</footer>
+</body>
+</html>
